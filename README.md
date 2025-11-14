@@ -18,7 +18,7 @@
 - [Performance Optimization](#performance-optimization)
 - [Technologies Used](#technologies-used)
 
-## 🎯 Overview
+## Overview
 
 This project implements a complete relational database system for an e-commerce platform. It demonstrates advanced SQL concepts including complex relationships, transactions, triggers, stored procedures, and query optimization.
 
@@ -61,7 +61,7 @@ This project implements a complete relational database system for an e-commerce 
 - **Multiple Triggers** for data integrity
 - **Optimized Indexes** for performance
 
-## ✨ Features
+## Features
 
 ### Customer Management
 - Customer registration and profile management
@@ -98,7 +98,7 @@ This project implements a complete relational database system for an e-commerce 
 - Inventory status
 - Low stock alerts
 
-## 📊 Entity Relationship Diagram
+## Entity Relationship Diagram
 
 ```
 ┌─────────────────┐         ┌─────────────────┐
@@ -161,7 +161,7 @@ This project implements a complete relational database system for an e-commerce 
 └─────────────────┘         └─────────────────┘
 ```
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 
@@ -231,7 +231,7 @@ SELECT
     (SELECT COUNT(*) FROM Orders) AS Orders;
 ```
 
-## 📝 Sample Queries
+## Sample Queries
 
 ### Basic Queries
 
@@ -432,7 +432,7 @@ EXEC sp_AddProductReview
     @ReviewText = 'Excellent product!';
 ```
 
-## 📊 Views
+## Views
 
 ### vw_ProductCatalog
 Complete product listing with all details
@@ -471,7 +471,7 @@ Products sorted by average rating
 SELECT TOP 10 * FROM vw_TopRatedProducts;
 ```
 
-## ⚡ Performance Optimization
+## Performance Optimization
 
 ### Indexes Created
 
@@ -499,7 +499,7 @@ CREATE INDEX IX_Products_Category_Price ON Products(CategoryID, Price);
 5. **Partition large tables** by date for better performance
 6. **Regular index maintenance** - rebuild fragmented indexes
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **SQL Server** - Relational database management system
 - **T-SQL** - Query language and stored procedures
@@ -509,7 +509,7 @@ CREATE INDEX IX_Products_Category_Price ON Products(CategoryID, Price);
 - **Views** - Data abstraction and reporting
 - **Transactions** - ACID compliance
 
-## 📈 Skills Demonstrated
+## Skills Demonstrated
 
 ```
 ✓ Database Design & Normalization    ✓ Complex JOINs (INNER, LEFT, RIGHT)
@@ -525,9 +525,7 @@ CREATE INDEX IX_Products_Category_Price ON Products(CategoryID, Price);
 
 **Victor Torres**
 - GitHub: [@vitugo23](https://github.com/vitugo23)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+- LinkedIn: [Your LinkedIn](https://linkedin.com/in/vitugo)
+- Email: vitugo.torres@gmail.com
 
 ---
-
-**Part of my SQL Portfolio** | [View Other Projects](https://github.com/vitugo23)
