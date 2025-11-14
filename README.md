@@ -5,7 +5,7 @@
 [![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 [![Database Design](https://img.shields.io/badge/Database-Design-blue)](https://github.com/vitugo23/ECommerce-Database)
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Database Schema](#database-schema)
@@ -520,12 +520,4 @@ CREATE INDEX IX_Products_Category_Price ON Products(CategoryID, Price);
 ✓ Transactions & ACID Properties      ✓ Query Optimization
 ✓ Index Design & Performance          ✓ Data Analysis & Reporting
 ```
-
-## 📞 Contact
-
-**Victor Torres**
-- GitHub: [@vitugo23](https://github.com/vitugo23)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/vitugo)
-- Email: vitugo.torres@gmail.com
-
 ---
